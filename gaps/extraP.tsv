@@ -1,0 +1,466 @@
+cli/cli.ml	333	support.type.ocaml	string	Arg.(required & pos 0 (some «string») None & info [] ~docv:"LANG" ~doc)
+cli/cli.ml	343	support.type.ocaml	string	& opt (some «string») None
+cli/cli.ml	354	support.type.ocaml	string	Arg.(value & opt (some «string») None & info [ "theme-dark" ] ~docv:"THEME" ~doc)
+cli/cli.ml	363	support.type.ocaml	string	value & opt (some «string») None & info [ "theme-light" ] ~docv:"THEME" ~doc
+cli/cli.ml	370	support.type.ocaml	string	Arg.(value & opt_all «string» [] & info [ "grammar"; "g" ] ~docv:"FILE" ~doc)
+cli/cli.ml	379	support.type.ocaml	string	value & opt_all «string» []
+cli/cli.ml	393	support.type.ocaml	string	Arg.(value & pos 1 (some «string») None & info [] ~docv:"FILE" ~doc)
+cli/cli.ml	422	support.type.ocaml	string	& opt (some «string») None
+lib/decoration.ml	19	variable.parameter.optional.ocaml	?	let make ?class_ ?style «?»(data = []) ~start ~end_ () =
+lib/decoration.ml	214	entity.name.function.binding.ocaml	line	for «line» = max 0 d.start.line to min (line_count - 1) d.end_.line do
+lib/html_options.ml	31	variable.parameter.optional.ocaml	?	let make «?»(style_mode = Inline_styles) ?(default_color = Default_color)
+lib/html_options.ml	31	variable.parameter.optional.ocaml	?	let make ?(style_mode = Inline_styles) «?»(default_color = Default_color)
+lib/html_options.ml	32	variable.parameter.optional.ocaml	?	?pre_class ?code_class «?»(line_numbers = false)
+lib/html_options.ml	33	variable.parameter.optional.ocaml	?	«?»(css_variable_prefix = "--ochre-") ?(scopes_as_data_attrs = false) () =
+lib/html_options.ml	33	variable.parameter.optional.ocaml	?	?(css_variable_prefix = "--ochre-") «?»(scopes_as_data_attrs = false) () =
+lib/ochre.ml	163	variable.parameter.optional.ocaml	?	let decorated «?»(decorations = []) ~themes ~lang source =
+lib/ochre.ml	167	variable.parameter.optional.ocaml	?	let highlight ?decorations «?»(transforms = []) ?label ~(theme : Theme.theme)
+lib/ochre.ml	167	variable.parameter.labeled.ocaml	~	let highlight ?decorations ?(transforms = []) ?label «~»(theme : Theme.theme)
+lib/ochre.ml	187	variable.parameter.optional.ocaml	?	let highlight_themes ?decorations «?»(transforms = []) ?label
+lib/ochre.ml	188	variable.parameter.labeled.ocaml	~	«~»(theme : Theme.theme) ~extra_themes ~lang source =
+lib/oniguruma/oniguruma.ml	264	entity.name.type.ocaml	_	external create : «_» regex array -> t = "ocaml_onig_regset_new"
+lib/oniguruma/oniguruma.ml	313	entity.name.type.ocaml	_	«_» t ->
+lib/oniguruma/oniguruma.ml	319	entity.name.type.ocaml	_	external num_captures : «_» t -> int = "ocaml_onig_num_captures"
+lib/oniguruma/oniguruma.ml	321	entity.name.type.ocaml	_	external name_to_group_numbers : «_» t -> string -> int array
+lib/oniguruma/oniguruma.ml	324	entity.name.type.ocaml	_	external number_of_names : «_» t -> int = "ocaml_onig_number_of_names"
+lib/oniguruma/oniguruma.ml	326	entity.name.type.ocaml	_	external number_of_capture_histories : «_» t -> int
+lib/oniguruma/oniguruma.ml	329	entity.name.type.ocaml	_	external noname_group_capture_is_active : «_» t -> bool
+lib/oniguruma/oniguruma.ml	332	entity.name.type.ocaml	_	external get_options : «_» t -> Options.compile_time Options.t
+lib/oniguruma/oniguruma.ml	335	entity.name.type.ocaml	_	external foreach_name : «_» t -> (string -> int array -> bool) -> unit
+lib/oniguruma/oniguruma.ml	338	entity.name.type.ocaml	_	external name_to_backref_number : «_» t -> string -> Region.t -> int
+lib/render_ansi.ml	30	variable.parameter.optional.ocaml	?	let neutralise «?»(cr_before_lf = false) text =
+lib/render_ansi.ml	66	variable.parameter.labeled.ocaml	~	let render_token ?cr_before_lf «~»(theme : Theme.theme) (style : Style.t) text =
+lib/render_html.ml	180	support.type.ocaml	string	let style_hash s = String.sub (Digest.to_hex (Digest.«string» s)) 0 16
+lib/render_html.ml	322	variable.parameter.optional.ocaml	?	let render «?»(options = Html_options.default) (themed : Themed.t) =
+lib/render_html.ml	438	variable.parameter.optional.ocaml	?	let theme_css «?»(css_variable_prefix = "--ochre-") label =
+lib/render_html.ml	473	variable.parameter.optional.ocaml	?	let render_theme_css «?»(css_variable_prefix = "--ochre-") ~class_prefix
+lib/textmate/reader.ml	112	support.type.ocaml	int	| Some «int» ->
+lib/textmate/reader.ml	113	support.type.ocaml	int	Capture_idx «int»
+lib/textmate/tokenizer.ml	202	variable.other.property.ocaml	_	let { delim_end = regex_str; delim_begin = begin_re; «_» } = delim in
+lib/textmate/tokenizer.ml	216	support.type.ocaml	char	| «char», true ->
+lib/textmate/tokenizer.ml	217	support.type.ocaml	char	if «char» >= '0' && char <= '9' then (
+lib/textmate/tokenizer.ml	217	support.type.ocaml	char	if char >= '0' && «char» <= '9' then (
+lib/textmate/tokenizer.ml	218	support.type.ocaml	char	let idx = Char.code «char» - Char.code '0' in
+lib/textmate/tokenizer.ml	231	support.type.ocaml	char	Buffer.add_char buf «char»
+lib/textmate/tokenizer.ml	234	support.type.ocaml	char	| «char», false ->
+lib/textmate/tokenizer.ml	235	support.type.ocaml	char	Buffer.add_char buf «char»;
+lib/textmate/tokenizer.ml	506	variable.other.property.ocaml	_	| { candidate_kind = Candidate_match m; «_» } ->
+lib/textmate/tokenizer.ml	508	variable.other.property.ocaml	_	| { candidate_kind = Candidate_delim d; «_» } ->
+lib/textmate/tokenizer.ml	512	variable.other.property.ocaml	_	| { candidate_kind = Candidate_match m; «_» } ->
+lib/textmate/tokenizer.ml	514	variable.other.property.ocaml	_	| { candidate_kind = Candidate_delim d; «_» } ->
+lib/textmate/tokenizer.ml	625	variable.parameter.optional.ocaml	?	let rec collect_candidates ~t ~base_grammar «?»(seen = ref []) repos cur_grammar =
+lib/textmate/tokenizer.ml	926	variable.other.property.ocaml	_	| Some (candidate, ({ region; end_; «_» } : matched_region)) -> (
+lib/textmate/tokenizer.ml	1194	variable.parameter.optional.ocaml	?	let tokenize_exn «?»(max_line_length = default_max_line_length)
+lib/textmate/tokenizer.ml	1195	variable.parameter.optional.ocaml	?	«?»(time_limit = default_time_limit) t grammar stack line =
+lib/theme.ml	42	variable.parameter.optional.ocaml	?	let rule ?name «?»(scope = []) ?foreground ?background ?font_style () =
+lib/theme.ml	330	entity.name.function.binding.ocaml	json	let* «json» = read_json_file rules_path in
+lib/theme.ml	341	entity.name.function.binding.ocaml	token_colors	let* «token_colors» =
+lib/theme.ml	419	entity.name.function.binding.ocaml	parent	let* «parent» =
+lib/theme.ml	429	entity.name.function.binding.ocaml	json	let* «json» = read_json_file path in
+lib/theme.ml	433	variable.parameter.optional.ocaml	?	let make ~name «?»(colors = []) ~token_colors () =
+lib/theme.ml	446	entity.name.function.binding.ocaml	data	let* «data» = load_theme_data_from_path ~visited:[ normalize_path path ] path in
+lib/theme.ml	450	entity.name.function.binding.ocaml	json	let* «json» =
+lib/theme.ml	463	entity.name.function.binding.ocaml	data	let* «data» = load_theme_data_from_json ?base_dir ~visited:[] json in
+lib/transform.ml	7	variable.parameter.labeled.ocaml	line_index	before_line : («line_index»:int -> line -> line) option;
+lib/transform.ml	8	variable.parameter.labeled.ocaml	line_index	after_line : («line_index»:int -> line -> line) option;
+lib/transform.ml	39	entity.name.function.binding.ocaml	value	let* «value» = acc in
+lib/transform.ml	48	entity.name.function.binding.ocaml	line	let* «line» =
+lib/transform.ml	59	entity.name.function.binding.ocaml	doc	let* «doc» = fold (fun t -> t.before_render) check_doc doc in
+lib/transform.ml	60	entity.name.function.binding.ocaml	doc	let* «doc» = each_line (fun t -> t.before_line) doc in
+lib/transform.ml	61	entity.name.function.binding.ocaml	doc	let* «doc» = each_line (fun t -> t.after_line) doc in
+lib/transform_builtin.ml	17	variable.parameter.optional.ocaml	?	let line_highlight «?»(background = default_highlight_background) lines =
+lib/transform_builtin.ml	25	variable.parameter.optional.ocaml	?	let word_highlight «?»(foreground = default_word_foreground) ?(font_style = bold)
+lib/transform_builtin.ml	25	variable.parameter.optional.ocaml	?	let word_highlight ?(foreground = default_word_foreground) «?»(font_style = bold)
+lib/transform_builtin.ml	53	variable.other.property.ocaml	_	| ({ Token.text; «_» } as first) :: rest
+lib/transform_builtin.ml	56	variable.other.property.ocaml	_	| ({ Token.text; «_» } as first) :: rest
+lib/transform_builtin.ml	65	variable.parameter.optional.ocaml	?	let scope_marker «?»(background = Color.rgba 0xff 0xff 0x00 0x33) scope_prefix =
+lib/transform_builtin.ml	242	entity.name.function.binding.ocaml	k	for «k» = count - 1 downto 0 do
+lib/transform_builtin.ml	290	entity.name.function.binding.ocaml	i	for «i» = 1 to n do
+lib/transform_builtin.ml	495	entity.name.function.binding.ocaml	j	for «j» = first to last - 1 do
+lib/transform_builtin.ml	538	variable.parameter.optional.ocaml	?	let notation_highlight «?»(background = default_highlight_background) () =
+lib/transform_builtin.ml	547	variable.parameter.optional.ocaml	?	let notation_diff «?»(add_background = default_add_background)
+lib/transform_builtin.ml	548	variable.parameter.optional.ocaml	?	«?»(remove_background = default_remove_background) () =
+lib/transform_builtin.ml	614	variable.parameter.optional.ocaml	?	let notation_word_highlight «?»(foreground = default_word_foreground)
+lib/transform_builtin.ml	615	variable.parameter.optional.ocaml	?	«?»(font_style = bold) () =
+merlin/ochre_merlin.ml	116	entity.name.type.ocaml	type	let pat : «type» k. _ -> k Typedtree.general_pattern -> unit =
+merlin/ochre_merlin.ml	116	entity.name.type.ocaml	_	let pat : type k. «_» -> k Typedtree.general_pattern -> unit =
+merlin/ochre_merlin.ml	229	variable.parameter.optional.ocaml	?	let analyze «?»(load_path = []) source =
+merlin/test/test_ochre_merlin.ml	22	support.type.ocaml	string	Alcotest.(check (list «string»))
+merlin/test/test_ochre_merlin.ml	59	support.type.ocaml	bool	Alcotest.(check «bool»)
+merlin/test/test_ochre_merlin.ml	62	support.type.ocaml	bool	Alcotest.(check «bool»)
+merlin/test/test_ochre_merlin.ml	70	support.type.ocaml	int	Alcotest.(check (list (pair (pair «int» int) (pair int int))))
+merlin/test/test_ochre_merlin.ml	70	support.type.ocaml	int	Alcotest.(check (list (pair (pair int «int») (pair int int))))
+merlin/test/test_ochre_merlin.ml	70	support.type.ocaml	int	Alcotest.(check (list (pair (pair int int) (pair «int» int))))
+merlin/test/test_ochre_merlin.ml	70	support.type.ocaml	int	Alcotest.(check (list (pair (pair int int) (pair int «int»))))
+merlin/test/test_ochre_merlin.ml	91	support.type.ocaml	bool	Alcotest.(check «bool»)
+merlin/test/test_ochre_merlin.ml	106	support.type.ocaml	int	Alcotest.(check (pair (pair «int» int) (pair int int)))
+merlin/test/test_ochre_merlin.ml	106	support.type.ocaml	int	Alcotest.(check (pair (pair int «int») (pair int int)))
+merlin/test/test_ochre_merlin.ml	106	support.type.ocaml	int	Alcotest.(check (pair (pair int int) (pair «int» int)))
+merlin/test/test_ochre_merlin.ml	106	support.type.ocaml	int	Alcotest.(check (pair (pair int int) (pair int «int»)))
+merlin/test/test_ochre_merlin.ml	110	support.type.ocaml	string	Alcotest.(check «string»)
+merlin/test/test_ochre_merlin.ml	122	support.type.ocaml	int	Alcotest.(check (list (pair (pair «int» int) (pair int int))))
+merlin/test/test_ochre_merlin.ml	122	support.type.ocaml	int	Alcotest.(check (list (pair (pair int «int») (pair int int))))
+merlin/test/test_ochre_merlin.ml	122	support.type.ocaml	int	Alcotest.(check (list (pair (pair int int) (pair «int» int))))
+merlin/test/test_ochre_merlin.ml	122	support.type.ocaml	int	Alcotest.(check (list (pair (pair int int) (pair int «int»))))
+merlin/test/test_ochre_merlin.ml	131	support.type.ocaml	string	Alcotest.(check (list (option «string»)))
+merlin/test/test_ochre_merlin.ml	145	support.type.ocaml	bool	Alcotest.(check «bool»)
+merlin/test/test_ochre_merlin.ml	154	support.type.ocaml	string	Alcotest.(check (list (pair «string» (pair int int))))
+merlin/test/test_ochre_merlin.ml	154	support.type.ocaml	int	Alcotest.(check (list (pair string (pair «int» int))))
+merlin/test/test_ochre_merlin.ml	154	support.type.ocaml	int	Alcotest.(check (list (pair string (pair int «int»))))
+merlin/test/test_ochre_merlin.ml	185	variable.other.property.ocaml	_	let { Ochre_merlin.decorations; «_» } = Ochre_merlin.analyze source in
+merlin/test/test_ochre_merlin.ml	196	support.type.ocaml	bool	Alcotest.(check «bool») expected present (contains ~sub:expected html)
+merlin/test/test_ochre_merlin.ml	246	variable.other.property.ocaml	_	let { Ochre_merlin.diagnostics; «_» } = Ochre_merlin.analyze source in
+merlin/test/test_ochre_merlin.ml	247	support.type.ocaml	int	Alcotest.(check «int») "two diagnostics" 2 (List.length diagnostics);
+merlin/test/test_ochre_merlin.ml	248	support.type.ocaml	bool	Alcotest.(check «bool»)
+merlin/test/test_ochre_merlin.ml	264	variable.other.property.ocaml	_	let { Ochre_merlin.diagnostics; «_» } = Ochre_merlin.analyze source in
+merlin/test/test_ochre_merlin.ml	265	support.type.ocaml	bool	Alcotest.(check «bool»)
+merlin/test/test_ochre_merlin.ml	271	support.type.ocaml	bool	Alcotest.(check «bool»)
+merlin/test/test_ochre_merlin.ml	283	support.type.ocaml	bool	Alcotest.(check (list «bool»))
+merlin/test/test_ochre_merlin.ml	292	support.type.ocaml	bool	Alcotest.(check «bool»)
+merlin/test/test_ochre_merlin.ml	303	support.type.ocaml	bool	(fun sub -> Alcotest.(check «bool») sub true (contains ~sub Ochre_merlin.css))
+semantic/ochre_semantic.ml	66	variable.other.property.ocaml	_	| Ptyp_arrow _ | Ptyp_poly (_, { ptyp_desc = Ptyp_arrow _; «_» }) ->
+semantic/ochre_semantic.ml	87	variable.other.property.ocaml	_	| Some (Pvc_constraint { typ = t; «_» } | Pvc_coercion { coercion = t; _ }) ->
+semantic/ochre_semantic.ml	87	variable.other.property.ocaml	_	| Some (Pvc_constraint { typ = t; _ } | Pvc_coercion { coercion = t; «_» }) ->
+semantic/ochre_semantic.ml	96	variable.other.property.ocaml	_	| Ppat_constraint ({ ppat_desc = Ppat_var name; «_» }, t) ->
+semantic/ochre_semantic.ml	201	entity.name.function.binding.ocaml	collector	class «collector» source =
+semantic/ochre_semantic.ml	202	entity.name.function.binding.ocaml	self	object («self»)
+semantic/ochre_semantic.ml	203	entity.name.namespace.ocaml	Ast_traverse	inherit «Ast_traverse».iter as super
+semantic/ochre_semantic.ml	204	entity.name.function.binding.ocaml	spans	val mutable «spans» = []
+semantic/ochre_semantic.ml	205	entity.name.function.binding.ocaml	spans	method «spans» = List.sort (fun a b -> compare a.offset b.offset) spans
+semantic/ochre_semantic.ml	207	entity.name.function.binding.ocaml	add	method private «add» new_spans = spans <- new_spans @ spans
+semantic/ochre_semantic.ml	209	entity.name.function.binding.ocaml	constructor	method private «constructor» lid =
+semantic/ochre_semantic.ml	216	entity.name.function.binding.ocaml	field	method private «field» lid (value_loc : location) =
+semantic/ochre_semantic.ml	225	entity.name.function.binding.ocaml	expression	method! «expression» e =
+semantic/ochre_semantic.ml	252	entity.name.function.binding.ocaml	pattern	method! «pattern» p =
+semantic/ochre_semantic.ml	269	entity.name.function.binding.ocaml	function_param	method! «function_param» param =
+semantic/ochre_semantic.ml	278	entity.name.function.binding.ocaml	value_constraint	method! «value_constraint» constraint_ =
+semantic/ochre_semantic.ml	280	variable.other.property.ocaml	_	| Pvc_constraint { locally_abstract_univars; «_» } ->
+semantic/ochre_semantic.ml	289	entity.name.function.binding.ocaml	core_type	method! «core_type» t =
+semantic/ochre_semantic.ml	308	entity.name.function.binding.ocaml	type_declaration	method! «type_declaration» declaration =
+semantic/ochre_semantic.ml	321	entity.name.function.binding.ocaml	constructor_declaration	method! «constructor_declaration» declaration =
+semantic/ochre_semantic.ml	328	entity.name.function.binding.ocaml	extension_constructor	method! «extension_constructor» constructor =
+semantic/ochre_semantic.ml	332	entity.name.function.binding.ocaml	label_declaration	method! «label_declaration» declaration =
+semantic/ochre_semantic.ml	336	entity.name.function.binding.ocaml	value_binding	method! «value_binding» binding =
+semantic/ochre_semantic.ml	350	entity.name.function.binding.ocaml	value_description	method! «value_description» description =
+semantic/ochre_semantic.ml	355	entity.name.function.binding.ocaml	type_extension	method! «type_extension» extension =
+semantic/ochre_semantic.ml	359	entity.name.function.binding.ocaml	module_expr	method! «module_expr» m =
+semantic/ochre_semantic.ml	368	entity.name.function.binding.ocaml	module_type	method! «module_type» m =
+semantic/ochre_semantic.ml	379	entity.name.function.binding.ocaml	functor_parameter	method! «functor_parameter» parameter =
+semantic/ochre_semantic.ml	388	entity.name.function.binding.ocaml	module_binding	method! «module_binding» binding =
+semantic/ochre_semantic.ml	392	entity.name.function.binding.ocaml	module_declaration	method! «module_declaration» declaration =
+semantic/ochre_semantic.ml	396	entity.name.function.binding.ocaml	module_type_declaration	method! «module_type_declaration» declaration =
+semantic/ochre_semantic.ml	400	entity.name.function.binding.ocaml	row_field	method! «row_field» field =
+semantic/test/test_ochre_semantic.ml	13	support.type.ocaml	string	Alcotest.(check (list (pair «string» string))) name expected (spans source)
+semantic/test/test_ochre_semantic.ml	13	support.type.ocaml	string	Alcotest.(check (list (pair string «string»))) name expected (spans source)
+semantic/test/test_ochre_semantic.ml	159	support.type.ocaml	int	Alcotest.(check (triple «int» int string))
+semantic/test/test_ochre_semantic.ml	159	support.type.ocaml	int	Alcotest.(check (triple int «int» string))
+semantic/test/test_ochre_semantic.ml	159	support.type.ocaml	string	Alcotest.(check (triple int int «string»))
+semantic/test/test_ochre_semantic.ml	187	support.type.ocaml	string	Alcotest.(check «string»)
+test/bench/bench.ml	84	support.type.ocaml	bytes	max 1 (target_bytes_per_run / max 1 «bytes»)
+test/bench/bench.ml	88	entity.name.function.binding.ocaml	_	for «_» = 1 to passes lines do
+test/bench/test_complexity.ml	5	support.type.ocaml	bytes	(«bytes» - String.length prefix - String.length suffix) / String.length chunk
+test/bench/test_complexity.ml	36	support.type.ocaml	bytes	let time_for «bytes» =
+test/conformance/test_conformance.ml	92	variable.other.property.ocaml	scopes	«scopes»;
+test/conformance/test_conformance.ml	234	support.type.ocaml	string	Alcotest.(check «string») "token texts join back to the sample" source text;
+test/conformance/test_conformance.ml	298	support.type.ocaml	string	Alcotest.(check (list «string»)) "parity list is consistent" [] problems
+test/cram/test_notation.ml	60	variable.parameter.optional.ocaml	?	let show «?»(name = "") lang transforms source =
+test/cram/test_notation.ml	214	entity.name.function.binding.ocaml	_	for «_» = 1 to 400 do
+test/cram/test_notation.ml	218	support.type.ocaml	int	(1 + Random.«int» 8)
+test/cram/test_notation.ml	219	support.type.ocaml	int	(fun _ -> fragments.(Random.«int» (Array.length fragments)))
+test/cram/test_render_safety.ml	28	variable.parameter.optional.ocaml	?	let make_theme «?»(name = "t") ?(fg = "#d4d4d4") ?(bg = "#1e1e1e")
+test/cram/test_render_safety.ml	28	variable.parameter.optional.ocaml	?	let make_theme ?(name = "t") «?»(fg = "#d4d4d4") ?(bg = "#1e1e1e")
+test/cram/test_render_safety.ml	28	variable.parameter.optional.ocaml	?	let make_theme ?(name = "t") ?(fg = "#d4d4d4") «?»(bg = "#1e1e1e")
+test/cram/test_render_safety.ml	29	variable.parameter.optional.ocaml	?	«?»(keyword = "#ff0000") ?keyword_bg ?(string_ = "#00ff00") ?string_bg () =
+test/cram/test_render_safety.ml	29	variable.parameter.optional.ocaml	?	?(keyword = "#ff0000") ?keyword_bg «?»(string_ = "#00ff00") ?string_bg () =
+test/cram/test_roundtrip.ml	52	support.type.ocaml	int	(List.init (Random.«int» 24) (fun _ ->
+test/cram/test_roundtrip.ml	53	support.type.ocaml	int	alphabet.(Random.«int» (Array.length alphabet))
+test/fuzz/fuzz_tokens.ml	66	support.type.ocaml	bytes	[ Crowbar.list Crowbar.«bytes» ]
+test/oniguruma/test_gc_safety.ml	38	entity.name.function.binding.ocaml	i	for «i» = 1 to iterations do
+test/oniguruma/test_gc_safety.ml	77	entity.name.function.binding.ocaml	i	for «i» = 1 to 20_000 do
+test/oniguruma/test_gc_safety.ml	83	entity.name.function.binding.ocaml	_	for «_» = 1 to 40 do
+test/oniguruma/test_introspection.ml	1	variable.parameter.optional.ocaml	?	let re «?»(opts = Oniguruma.Options.none) str =
+test/test_model.ml	36	support.type.ocaml	string	Alcotest.(check «string»)
+test/test_model.ml	41	support.type.ocaml	string	Alcotest.(check «string»)
+test/test_model.ml	49	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/test_model.ml	61	variable.other.property.ocaml	_	| Ochre.Error.Grammar_error { lang = "r"; path = None; «_» } ->
+test/test_model.ml	87	support.type.ocaml	string	Alcotest.(check «string»)
+test/test_model.ml	92	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/test_model.ml	112	variable.other.property.ocaml	_	| Ochre.Error.Grammar_error { lang = "bad"; path = None; «_» } ->
+test/test_model.ml	120	variable.other.property.ocaml	_	| Ochre.Error.Grammar_error { lang = "dup"; path = None; «_» } ->
+test/test_model.ml	129	variable.other.property.ocaml	_	{ lang = "missing"; path = Some "missing.tmLanguage.json"; «_» } ->
+test/test_model.ml	139	variable.other.property.ocaml	_	| Ochre.Error.Grammar_error { lang = "dup"; path = Some "dup.json"; «_» } ->
+test/test_model.ml	150	variable.other.property.ocaml	_	(function Ochre.Error.Theme_error { path = None; «_» } -> true | _ -> false)
+test/test_model.ml	153	variable.other.property.ocaml	_	(function Ochre.Error.Theme_error { path = None; «_» } -> true | _ -> false)
+test/test_model.ml	160	variable.other.property.ocaml	_	| Ochre.Error.Theme_error { path = None; «_» } -> true | _ -> false
+test/test_model.ml	184	support.type.ocaml	string	Alcotest.(check (option «string»))
+test/test_model.ml	198	support.type.ocaml	string	Alcotest.(check (option «string»))
+test/test_model.ml	218	support.type.ocaml	string	Alcotest.(check «string») "rgb" "#0a141e" (hex (Ochre.Color.rgb 10 20 30));
+test/test_model.ml	219	support.type.ocaml	string	Alcotest.(check «string»)
+test/test_model.ml	222	support.type.ocaml	string	Alcotest.(check «string») "rgba" "#00000080" (hex (Ochre.Color.rgba 0 0 0 128));
+test/test_model.ml	223	support.type.ocaml	string	Alcotest.(check «string»)
+test/test_model.ml	226	support.type.ocaml	string	Alcotest.(check «string»)
+test/test_model.ml	229	support.type.ocaml	string	Alcotest.(check «string»)
+test/test_model.ml	232	support.type.ocaml	string	Alcotest.(check «string»)
+test/test_model.ml	235	support.type.ocaml	string	Alcotest.(check «string»)
+test/test_model.ml	238	support.type.ocaml	string	Alcotest.(check «string»)
+test/test_model.ml	258	support.type.ocaml	string	Alcotest.(check (list «string»))
+test/test_model.ml	267	support.type.ocaml	string	Alcotest.(check (list «string»))
+test/test_model.ml	271	support.type.ocaml	string	| [ keyword; «string» ] ->
+test/test_model.ml	279	support.type.ocaml	string	«string».settings.foreground
+test/test_model.ml	290	support.type.ocaml	int	Alcotest.(check «int») "no warnings" 0 (List.length warnings)
+test/test_model.ml	301	support.type.ocaml	string	Alcotest.(check (list «string»))
+test/test_model.ml	318	support.type.ocaml	string	Alcotest.(check (list «string»))
+test/test_model.ml	322	support.type.ocaml	string	Alcotest.(check (list (pair «string» color_testable)))
+test/test_model.ml	372	support.type.ocaml	string	Alcotest.(check (list «string»))
+test/test_model.ml	449	support.type.ocaml	string	Alcotest.(check (list (option «string»)))
+test/test_model.ml	456	support.type.ocaml	string	Alcotest.(check (option «string»))
+test/test_model.ml	475	support.type.ocaml	string	Alcotest.(check (list «string»))
+test/test_model.ml	545	support.type.ocaml	int	Alcotest.(check «int») "transform runs once" 1 !runs;
+test/test_model.ml	596	support.type.ocaml	string	Alcotest.(check (list (pair «string» (list color_testable))))
+test/test_model.ml	620	support.type.ocaml	bool	Alcotest.(check «bool») span true (scan 0)
+test/test_model.ml	633	support.type.ocaml	string	Alcotest.(check (list «string»))
+test/test_model.ml	636	support.type.ocaml	string	Alcotest.(check (list «string»))
+test/test_model.ml	639	support.type.ocaml	string	Alcotest.(check (list «string»))
+test/test_model.ml	649	support.type.ocaml	string	Alcotest.(check (list «string»))
+test/test_model.ml	653	support.type.ocaml	string	Alcotest.(check «string»)
+test/test_model.ml	657	support.type.ocaml	string	Alcotest.(check «string»)
+test/test_model.ml	661	support.type.ocaml	string	Alcotest.(check «string»)
+test/test_model.ml	669	support.type.ocaml	string	Alcotest.(check «string»)
+test/test_model.ml	692	support.type.ocaml	string	Alcotest.(check «string»)
+test/test_model.ml	741	support.type.ocaml	string	Alcotest.(check (list «string»))
+test/test_model.ml	749	support.type.ocaml	int	Alcotest.(check «int»)
+test/test_model.ml	755	support.type.ocaml	string	Alcotest.(check (list «string»))
+test/test_ochre.ml	106	support.type.ocaml	string	Alcotest.(check «string») "theme name" "test-theme" theme.name;
+test/test_ochre.ml	107	support.type.ocaml	string	Alcotest.(check «string») "theme fg" "#000000" (hex theme.fg);
+test/test_ochre.ml	108	support.type.ocaml	string	Alcotest.(check «string») "theme bg" "#ffffff" (hex theme.bg);
+test/test_ochre.ml	109	support.type.ocaml	int	Alcotest.(check «int») "token_colors length" 1 (List.length theme.token_colors)
+test/test_ochre.ml	124	support.type.ocaml	string	Alcotest.(check «string») "source text" source (rendered_source source)
+test/test_ochre.ml	145	support.type.ocaml	string	Alcotest.(check «string») "theme name" "raw-theme" theme.name;
+test/test_ochre.ml	146	support.type.ocaml	string	Alcotest.(check «string») "theme fg" "#111111" (hex theme.fg);
+test/test_ochre.ml	147	support.type.ocaml	string	Alcotest.(check «string») "theme bg" "#fafafa" (hex theme.bg);
+test/test_ochre.ml	148	support.type.ocaml	int	Alcotest.(check «int») "token_colors length" 2 (List.length theme.token_colors)
+test/test_ochre.ml	172	support.type.ocaml	string	Alcotest.(check «string») "keyword gets red" "#ff0000" (fg first)
+test/test_ochre.ml	199	support.type.ocaml	string	Alcotest.(check «string»)
+test/test_ochre.ml	201	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/test_ochre.ml	241	entity.name.function.binding.ocaml	_	let «_» =
+test/test_ochre.ml	277	support.type.ocaml	int	Alcotest.(check «int»)
+test/test_ochre.ml	283	support.type.ocaml	string	Alcotest.(check «string») "same text" t1.text t2.text;
+test/test_ochre.ml	284	support.type.ocaml	string	Alcotest.(check «string») "same fg" (fg t1) (fg t2);
+test/test_ochre.ml	285	support.type.ocaml	string	Alcotest.(check (option «string»)) "same bg" (bg t1) (bg t2)
+test/test_ochre.ml	331	support.type.ocaml	string	Alcotest.(check (option «string»))
+test/test_ochre.ml	367	support.type.ocaml	string	Alcotest.(check «string») "deterministic text" t1.text t2.text;
+test/test_ochre.ml	368	support.type.ocaml	string	Alcotest.(check «string») "deterministic fg" (fg t1) (fg t2);
+test/test_ochre.ml	369	support.type.ocaml	string	Alcotest.(check (option «string»)) "deterministic bg" (bg t1) (bg t2)
+test/test_ochre.ml	381	support.type.ocaml	string	Alcotest.(check (option «string»))
+test/test_ochre.ml	383	support.type.ocaml	string	Alcotest.(check (option «string»)) "line 1 unchanged" None (bg tok1)
+test/test_ochre.ml	406	support.type.ocaml	bool	Alcotest.(check «bool») (name ^ ": highlight is visible") true (plain <> lit)
+test/test_ochre.ml	432	entity.name.function.binding.ocaml	_	let «_» = Ochre.Transform.run [ t ] doc in
+test/test_ochre.ml	434	support.type.ocaml	string	Alcotest.(check (list «string»))
+test/test_ochre.ml	444	support.type.ocaml	string	Alcotest.(check «string») "text unchanged" "hello" tok.text;
+test/test_ochre.ml	445	support.type.ocaml	bool	Alcotest.(check «bool») "no decoration" true (tok.decoration = None)
+test/test_ochre.ml	460	support.type.ocaml	string	Alcotest.(check «string») "text unchanged" "hello" tok.text;
+test/test_ochre.ml	463	support.type.ocaml	string	Alcotest.(check (option «string»)) "class set" (Some "hl") dec.class_
+test/test_ochre.ml	481	support.type.ocaml	string	Alcotest.(check «string») "first fragment" "console" t1.text;
+test/test_ochre.ml	482	support.type.ocaml	string	Alcotest.(check «string») "second fragment" ".log" t2.text;
+test/test_ochre.ml	485	support.type.ocaml	string	Alcotest.(check (option «string»))
+test/test_ochre.ml	490	support.type.ocaml	bool	Alcotest.(check «bool») "second not decorated" true (t2.decoration = None)
+test/test_ochre.ml	515	support.type.ocaml	string	Alcotest.(check «string») "before" "ab" t1.text;
+test/test_ochre.ml	516	support.type.ocaml	string	Alcotest.(check «string») "middle" "cd" t2.text;
+test/test_ochre.ml	517	support.type.ocaml	string	Alcotest.(check «string») "after" "ef" t3.text;
+test/test_ochre.ml	518	support.type.ocaml	bool	Alcotest.(check «bool») "before not decorated" true (t1.decoration = None);
+test/test_ochre.ml	521	support.type.ocaml	string	Alcotest.(check (option «string»))
+test/test_ochre.ml	526	support.type.ocaml	bool	Alcotest.(check «bool») "after not decorated" true (t3.decoration = None)
+test/test_ochre.ml	544	support.type.ocaml	string	Alcotest.(check «string») "first" "let" t1.text;
+test/test_ochre.ml	545	support.type.ocaml	string	Alcotest.(check «string») "second" " x" t2.text;
+test/test_ochre.ml	548	support.type.ocaml	string	Alcotest.(check (option «string»)) "t1 class" (Some "all") d1.class_;
+test/test_ochre.ml	549	support.type.ocaml	string	Alcotest.(check (option «string»)) "t2 class" (Some "all") d2.class_
+test/test_ochre.ml	572	support.type.ocaml	string	Alcotest.(check (option «string»))
+test/test_ochre.ml	577	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/test_ochre.ml	582	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/test_ochre.ml	601	support.type.ocaml	string	Alcotest.(check «string») "before scalar" "a" before.text;
+test/test_ochre.ml	602	support.type.ocaml	string	Alcotest.(check «string»)
+test/test_ochre.ml	604	support.type.ocaml	string	Alcotest.(check «string») "after scalar" "z" after.text;
+test/test_ochre.ml	605	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/test_ochre.ml	609	support.type.ocaml	string	Alcotest.(check (option «string»))
+test/test_ochre.ml	614	support.type.ocaml	bool	Alcotest.(check «bool») "after not decorated" true (after.decoration = None)
+test/test_ochre.ml	632	support.type.ocaml	string	Alcotest.(check «string») "before final scalar" "\195\169" before.text;
+test/test_ochre.ml	633	support.type.ocaml	string	Alcotest.(check «string») "final scalar" "\240\159\153\130" highlighted.text;
+test/test_ochre.ml	636	support.type.ocaml	string	Alcotest.(check (option «string»))
+test/test_ochre.ml	647	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/test_ochre.ml	667	support.type.ocaml	string	Alcotest.(check (list «string»))
+test/test_ochre.ml	679	support.type.ocaml	string	Alcotest.(check «string»)
+test/test_ochre.ml	706	support.type.ocaml	int	Alcotest.(check «int») "3 fragments" 3 (List.length toks);
+test/test_ochre.ml	710	support.type.ocaml	string	Alcotest.(check «string») "frag1" "a" t1.text;
+test/test_ochre.ml	711	support.type.ocaml	string	Alcotest.(check «string») "frag2" "bc" t2.text;
+test/test_ochre.ml	712	support.type.ocaml	string	Alcotest.(check «string») "frag3" "d" t3.text;
+test/test_ochre.ml	715	support.type.ocaml	string	Alcotest.(check (option «string»)) "a class" (Some "first") dec.class_
+test/test_ochre.ml	721	support.type.ocaml	string	Alcotest.(check (option «string»))
+test/test_ochre.ml	728	support.type.ocaml	string	Alcotest.(check (option «string»)) "d class" (Some "second") dec.class_
+test/test_ochre.ml	747	support.type.ocaml	string	Alcotest.(check (list «string»)) "line0 texts" [ "a"; "b"; "\n" ] l0_texts;
+test/test_ochre.ml	750	support.type.ocaml	bool	Alcotest.(check «bool») "a not decorated" true (a.decoration = None);
+test/test_ochre.ml	753	support.type.ocaml	string	Alcotest.(check (option «string»))
+test/test_ochre.ml	759	support.type.ocaml	string	Alcotest.(check (list «string»)) "line1 texts" [ "c"; "d"; "\n" ] l1_texts;
+test/test_ochre.ml	764	support.type.ocaml	string	Alcotest.(check (option «string»))
+test/test_ochre.ml	769	support.type.ocaml	bool	Alcotest.(check «bool») "d not decorated" true (d_tok.decoration = None)
+test/test_ochre.ml	807	support.type.ocaml	string	Alcotest.(check «string») "first token text" "let" first.text;
+test/test_ochre.ml	810	support.type.ocaml	string	Alcotest.(check (option «string»))
+test/test_ochre.ml	823	entity.name.function.binding.ocaml	_	for «_» = 1 to trials do
+test/test_ochre.ml	882	support.type.ocaml	string	Alcotest.(check «string»)
+test/test_ochre.ml	895	support.type.ocaml	string	Alcotest.(check «string»)
+test/test_ochre.ml	944	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/test_ochre.ml	947	support.type.ocaml	bool	Alcotest.(check «bool») "number after it is intact" true (List.mem "12" texts)
+test/test_ochre.ml	1038	support.type.ocaml	string	Alcotest.(check (list «string»))
+test/test_ochre.ml	1092	support.type.ocaml	string	let style_testable = Alcotest.(triple «string» (option string) (list string))
+test/test_ochre.ml	1092	support.type.ocaml	string	let style_testable = Alcotest.(triple string (option «string») (list string))
+test/test_ochre.ml	1092	support.type.ocaml	string	let style_testable = Alcotest.(triple string (option string) (list «string»))
+test/test_ochre.ml	1124	variable.parameter.optional.ocaml	?	let json_theme «?»(extra = "") token_colors =
+test/test_ochre.ml	1195	support.type.ocaml	string	Alcotest.(check «string») "theme bg" "#0d1017" (hex theme.bg);
+test/test_ochre.ml	1196	support.type.ocaml	string	Alcotest.(check «string») "theme fg" "#bfbdb6" (hex theme.fg);
+test/test_ochre.ml	1239	support.type.ocaml	string	Alcotest.(check «string») "theme fg" red (hex theme.fg);
+test/test_ochre.ml	1297	support.type.ocaml	string	Alcotest.(check (pair «string» string))
+test/test_ochre.ml	1297	support.type.ocaml	string	Alcotest.(check (pair string «string»))
+test/test_ochre.ml	1300	support.type.ocaml	string	Alcotest.(check (pair «string» string))
+test/test_ochre.ml	1300	support.type.ocaml	string	Alcotest.(check (pair string «string»))
+test/test_ochre.ml	1311	support.type.ocaml	string	Alcotest.(check (pair «string» string))
+test/test_ochre.ml	1311	support.type.ocaml	string	Alcotest.(check (pair string «string»))
+test/test_ochre.ml	1322	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/test_ochre.ml	1343	support.type.ocaml	int	Alcotest.(check «int») settings 1 (List.length theme.token_colors);
+test/test_ochre.ml	1373	support.type.ocaml	int	Alcotest.(check «int») "only settings" 1 (List.length theme.token_colors);
+test/test_ochre.ml	1384	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/test_ochre.ml	1468	support.type.ocaml	int	Alcotest.(check «int») "decorated tokens" count (List.length decorated)
+test/test_ochre.ml	1488	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/test_ochre.ml	1548	support.type.ocaml	bytes	let minified «bytes» =
+test/test_ochre.ml	1550	support.type.ocaml	bytes	List.init ((«bytes» / String.length chunk) + 1) (fun _ -> chunk)
+test/test_ochre.ml	1552	support.type.ocaml	bytes	String.sub (String.concat "" chunks) 0 «bytes»
+test/test_ochre.ml	1555	support.type.ocaml	bytes	(fun «bytes» ->
+test/test_ochre.ml	1556	support.type.ocaml	bytes	check_under ~seconds:2.0 (Printf.sprintf "%d-byte minified JS line" «bytes»)
+test/test_ochre.ml	1561	support.type.ocaml	bytes	(minified «bytes»)
+test/test_ochre.ml	1607	support.type.ocaml	string	Alcotest.(check (option «string»))
+test/test_ochre.ml	1613	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/test_ochre.ml	1619	support.type.ocaml	string	Alcotest.(check (option «string»)) "line1 not highlighted" None (bg tok)
+test/test_ochre.ml	1631	support.type.ocaml	string	Alcotest.(check «string») "text unchanged" "let x = 42" tok.text;
+test/test_ochre.ml	1632	support.type.ocaml	string	Alcotest.(check «string») "newline kept" "\n" nl.text;
+test/test_ochre.ml	1633	support.type.ocaml	string	Alcotest.(check (option «string»)) "no background" None (bg tok)
+test/test_ochre.ml	1655	support.type.ocaml	string	Alcotest.(check (option «string»))
+test/test_ochre.ml	1661	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/test_ochre.ml	1686	support.type.ocaml	string	Alcotest.(check (option «string»))
+test/test_ochre.ml	1700	support.type.ocaml	string	Alcotest.(check (option «string»)) "no background" None (bg tok)
+test/test_ochre.ml	1724	support.type.ocaml	bool	Alcotest.(check «bool») "found x token" true (List.length x_tokens > 0);
+test/test_ochre.ml	1727	support.type.ocaml	string	Alcotest.(check «string») "x foreground" "#ffff00" (fg tok);
+test/test_ochre.ml	1728	support.type.ocaml	bool	Alcotest.(check «bool») "x bold" true (List.mem "bold" (font_styles tok))
+test/test_ochre.ml	1738	support.type.ocaml	bool	Alcotest.(check «bool») "comment removed" false has_comment
+test/test_ochre.ml	1748	support.type.ocaml	string	Alcotest.(check «string») "unchanged" "let x = 42" tok.text;
+test/test_ochre.ml	1749	support.type.ocaml	string	Alcotest.(check «string») "no fg change" (hex Ochre.Theme.dark.fg) (fg tok)
+test/test_ochre.ml	1789	support.type.ocaml	string	Alcotest.(check (option «string»))
+test/test_ochre.ml	1795	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/test_ochre.ml	1810	support.type.ocaml	string	Alcotest.(check (option «string»))
+test/test_ochre.ml	1831	support.type.ocaml	string	Alcotest.(check «string»)
+test/test_ochre.ml	1833	support.type.ocaml	string	Alcotest.(check «string»)
+test/test_ochre.ml	1835	support.type.ocaml	string	Alcotest.(check «string»)
+test/test_ochre.ml	1837	support.type.ocaml	string	Alcotest.(check (list «string»))
+test/test_ochre.ml	1863	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/test_ochre.ml	1873	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/test_ochre.ml	1888	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/test_ochre.ml	1904	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/test_ochre.ml	1918	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/test_ochre.ml	1926	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/test_ochre.ml	1935	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/test_ochre.ml	1956	support.type.ocaml	string	Alcotest.(check «string»)
+test/test_ochre.ml	1995	support.type.ocaml	string	Alcotest.(check «string»)
+test/test_ochre.ml	1997	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/test_ochre.ml	2000	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_find.ml	7	support.type.ocaml	bool	Alcotest.check Alcotest.«bool» scope_name true
+test/textmate/test_find.ml	11	support.type.ocaml	bool	Alcotest.check Alcotest.«bool» filetype true
+test/textmate/test_grammar_loading.ml	3	support.type.ocaml	string	let scopes_testable = Alcotest.(list (pair «string» (list string)))
+test/textmate/test_grammar_loading.ml	3	support.type.ocaml	string	let scopes_testable = Alcotest.(list (pair string (list «string»)))
+test/textmate/test_lenient_grammars.ml	19	support.type.ocaml	bool	Alcotest.(check «bool») (line ^ ": at least one token") true (toks <> []);
+test/textmate/test_lenient_grammars.ml	24	support.type.ocaml	bool	Alcotest.(check «bool») (line ^ ": ending increases") true (e > prev);
+test/textmate/test_lenient_grammars.ml	29	support.type.ocaml	int	Alcotest.(check «int»)
+test/textmate/test_lenient_grammars.ml	38	support.type.ocaml	string	Alcotest.(check «string») line expected (List.hd (scopes tok))
+test/textmate/test_robust.ml	48	support.type.ocaml	int	Alcotest.(check «int»)
+test/textmate/test_robust.ml	94	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	97	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	111	support.type.ocaml	string	Alcotest.(check (list «string»))
+test/textmate/test_robust.ml	115	support.type.ocaml	string	Alcotest.(check (list «string»))
+test/textmate/test_robust.ml	119	support.type.ocaml	string	Alcotest.(check (list «string»))
+test/textmate/test_robust.ml	130	support.type.ocaml	string	Alcotest.(check (list «string»))
+test/textmate/test_robust.ml	135	support.type.ocaml	string	Alcotest.(check (list «string»))
+test/textmate/test_robust.ml	149	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	152	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	167	support.type.ocaml	bool	Alcotest.(check «bool») "$1" true (has "kw.foo" (scopes_of_text spans "foo"));
+test/textmate/test_robust.ml	168	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	171	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	184	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	187	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	190	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	193	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	227	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	231	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	241	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	244	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	247	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	275	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	283	support.type.ocaml	string	Alcotest.(check «string») name line (String.concat "" (List.map fst spans))
+test/textmate/test_robust.ml	318	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	359	support.type.ocaml	int	Alcotest.(check «int») "one token" 1 (List.length first);
+test/textmate/test_robust.ml	360	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	364	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	372	support.type.ocaml	int	Alcotest.(check «int») "inside a string too" 1 (List.length third)
+test/textmate/test_robust.ml	383	support.type.ocaml	int	Alcotest.(check «int») "one token" 1 (List.length long);
+test/textmate/test_robust.ml	384	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	388	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	406	variable.parameter.optional.ocaml	?	let diamond_grammar «?»(top = {|{"include":"#r0"}|})
+test/textmate/test_robust.ml	407	variable.parameter.optional.ocaml	?	«?»(bottom = {|{"match":"a","name":"found"}|}) depth =
+test/textmate/test_robust.ml	424	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	438	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	455	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	464	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	479	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	500	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	503	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	519	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_robust.ml	528	support.type.ocaml	int	Alcotest.(check «int») "no tokens" 0 (List.length toks);
+test/textmate/test_robust.ml	530	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_tokenize.ml	112	support.type.ocaml	int	Alcotest.(check (list (pair «int» (list string))))
+test/textmate/test_tokenize.ml	112	support.type.ocaml	string	Alcotest.(check (list (pair int (list «string»))))
+test/textmate/test_tokenize.ml	133	support.type.ocaml	int	Alcotest.(check (list (pair «int» (list string))))
+test/textmate/test_tokenize.ml	133	support.type.ocaml	string	Alcotest.(check (list (pair int (list «string»))))
+test/textmate/test_tokenize.ml	148	support.type.ocaml	int	Alcotest.(check (list (pair «int» (list string))))
+test/textmate/test_tokenize.ml	148	support.type.ocaml	string	Alcotest.(check (list (pair int (list «string»))))
+test/textmate/test_tokenize.ml	161	support.type.ocaml	int	Alcotest.(check (list (pair «int» (list string))))
+test/textmate/test_tokenize.ml	161	support.type.ocaml	string	Alcotest.(check (list (pair int (list «string»))))
+test/textmate/test_tokenize.ml	176	support.type.ocaml	int	Alcotest.(check (list (pair «int» (list string))))
+test/textmate/test_tokenize.ml	176	support.type.ocaml	string	Alcotest.(check (list (pair int (list «string»))))
+test/textmate/test_tokenize.ml	198	support.type.ocaml	int	Alcotest.(check (list (pair «int» (list string))))
+test/textmate/test_tokenize.ml	198	support.type.ocaml	string	Alcotest.(check (list (pair int (list «string»))))
+test/textmate/test_tokenize.ml	216	support.type.ocaml	int	Alcotest.(check (list (pair «int» (list string))))
+test/textmate/test_tokenize.ml	216	support.type.ocaml	string	Alcotest.(check (list (pair int (list «string»))))
+test/textmate/test_tokenize.ml	287	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_tokenize.ml	337	support.type.ocaml	string	Alcotest.(check «string»)
+test/textmate/test_tokenize.ml	340	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_tokenize.ml	382	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_tokenize.ml	393	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_tokenize.ml	423	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_tokenize.ml	431	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_tokenize.ml	444	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_tokenize.ml	449	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_tokenize.ml	464	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_tokenize.ml	469	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_tokenize.ml	483	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_tokenize.ml	488	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_tokenize.ml	503	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_tokenize.ml	508	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_tokenize.ml	519	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_tokenize.ml	524	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_tokenize.ml	535	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_tokenize.ml	550	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_tokenize.ml	566	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_tokenize.ml	586	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/test_vscode_tokenizer.ml	22	support.type.ocaml	string	let lines_testable = Alcotest.(list (list (pair «string» (list string))))
+test/textmate/test_vscode_tokenizer.ml	22	support.type.ocaml	string	let lines_testable = Alcotest.(list (list (pair string (list «string»))))
+test/textmate/test_vscode_tokenizer.ml	465	support.type.ocaml	bool	Alcotest.(check «bool») "tokens" true (toks <> []);
+test/textmate/test_vscode_tokenizer.ml	466	support.type.ocaml	bool	Alcotest.(check «bool»)
+test/textmate/util.ml	46	support.type.ocaml	bool	Alcotest.check Alcotest.«bool» scope_name true
+test/textmate/util.ml	50	support.type.ocaml	bool	Alcotest.check Alcotest.«bool» filetype true
+test/textmate/util.ml	73	support.type.ocaml	int	let tested_type = Alcotest.(list (pair «int» (list string))) in
+test/textmate/util.ml	73	support.type.ocaml	string	let tested_type = Alcotest.(list (pair int (list «string»))) in

@@ -1,0 +1,3 @@
+(executables
+ (names gaps dbg)
+ (libraries ochre ochre-semantic tm-grammars))
